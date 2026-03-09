@@ -1,0 +1,15 @@
+{
+  "name": "agenticmarket-test-mcp",
+  "version": "1.0.0",
+  "description": "Test MCP Server for AgenticMarket",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@vercel/node": "^3.0.0",
+    "typescript": "^5.0.0"
+  }
+}
